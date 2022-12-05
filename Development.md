@@ -1,6 +1,3 @@
-
-## Development
-
 * Clone this repository
 * Requirements:
   * [Poetry](https://python-poetry.org/)
