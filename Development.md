@@ -1,3 +1,5 @@
+To begin:
+
 * Clone this repository
 * Requirements:
   * [Poetry](https://python-poetry.org/)
@@ -20,11 +22,26 @@ poetry shell
 pytest
 ```
 
+This will run the tests outlined in the `tests` directory.
+
 ### Documentation
 
 The documentation is automatically generated from the content of the [docs directory](./docs) and from the docstrings
  of the public signatures of the source code. The documentation is updated and published as a [Github project page
  ](https://pages.github.com/) automatically as part each release.
+
+### Changelog
+
+This package uses [Python-kacl](https://github.com/mschmieder/python-kacl#create-a-changelog) to maintain a Changelog. 
+To add a statement to the changelog, do something like one of the following lines:
+
+```
+kacl-cli add fixed 'We fixed some bad issues' --modify
+kacl-cli add added 'We just added some new cool stuff' --modify
+kacl-cli add changed 'And changed things a bit' --modify
+```
+
+Changelog statements are high level descriptions of changes made to the package that an end user would be concerned with. They are not as granular as commit messages. It is important to add to the Changelog before releases because the CI/CD pipeline won't complete if there haven't been any changes recorded. 
 
 ### Releasing
 
